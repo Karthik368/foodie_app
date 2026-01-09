@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <title>Foodie-Delivery</title>
+    <link rel="icon" href="{% static 'images/logo.png' %}">
+    <link rel="stylesheet" href="{% static 'foodie_css/index.css' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Jersey+10&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div id="main-img">
+            <img src="{% static 'images/logo.png' %}" width="350px" style="border: 5px solid white; border-radius: 10px;">
+        </div>
+        <div class="main">
+                <a href="">Home</a>
+                <a href="">Services</a>
+                <a href="">Orders</a>
+                <a href="">Place a Food</a>
+                <a href="">Address</a>
+            <div style="cursor: pointer;">
+                <img src="{% static 'images/user.png' %}" width="50px">
+            </div>
+        </div>
+    </header>
+    
+</body>
+</html>
